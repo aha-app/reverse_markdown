@@ -5,7 +5,7 @@ module ReverseMarkdown
 
       def treat_children(node)
         @table_did_begin = false
-        node.children.each_with_index.inject('') do |memo, pair|
+        node.children.each_with_index.inject(+'') do |memo, pair|
           child = pair[0]
           index = pair[1]
           memo << treat(child, index)
