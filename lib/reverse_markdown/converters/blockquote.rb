@@ -4,7 +4,7 @@ module ReverseMarkdown
       def convert(node, index)
         content = treat_children(node).strip
         content = ReverseMarkdown::Cleaner.new.remove_newlines(content)
-        '> ' << content.lines.to_a.join('> ')
+        +'> ' << content.lines.to_a.join('> ')
       end
     end
   end
